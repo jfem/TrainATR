@@ -1,0 +1,26 @@
+{
+  "name": "trainatr",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Programaci\u00f3n deportiva ATR multidisciplina: escritorio (Electron) + m\u00f3vil (PWA) con archivo semanal .atrw",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  }
+}
