@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.log
+# Datos locales del atleta: nunca al repositorio
+*.sqlite
+*.atrw
+!packages/format/test/fixtures/*.atrw
